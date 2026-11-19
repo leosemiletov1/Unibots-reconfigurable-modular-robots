@@ -10,16 +10,18 @@ The robot is made up of a multitude of identical sub-units, or "unibots" which c
 
 Each individual bot consists of three main limbs, with two rolling contact geared joints between the limbs. Each joint is powered by a servo motor, and is capable of 330 degrees of rotation.
 
-img
+<img width="619" height="320" alt="image" src="https://github.com/user-attachments/assets/2842370d-7a5e-40a1-bb59-0f24b4c6b393" />
+<img width="657" height="101" alt="image" src="https://github.com/user-attachments/assets/742aba9d-1ff5-4d48-b180-6c7a041c399e" />
+
 
 Each unibot has 24 electromagnets, evenly distributed across its sides. By powering them on or off, a unibot can latch onto other robots.
 
-Electronic components are distributed equally among the three hollow limbs of the unibot:
+Electronic control components, such as the esp32 and motor drivers are mainly contained in the left valence limb, while the battery is in the central limb. The right valence limb is left entirely empty:
 
-img
+<img width="742" height="116" alt="image" src="https://github.com/user-attachments/assets/cfa13068-fbd4-4dc6-acd8-3685405428e1" />
 
-However, ample amounts of empty space are left available for upgrades such as additional sensors, larger motors, or an increased battery capacity.
-The base design of the robot is designed with a xiao esp32 microcontroller, an mpu6050 imu for angle and acceleration sensing, and fsajdflasjflsajk
+This space is left available for upgrades such as additional sensors, larger motors, or an increased battery capacity.
+
 Currently, unibots must be reconfigured by hand.
 
 # Manufacture and assembly:
