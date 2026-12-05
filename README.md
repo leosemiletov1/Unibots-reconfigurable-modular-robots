@@ -16,13 +16,13 @@ Each individual bot consists of three main limbs, with two rolling contact geare
 
 Each unibot has 24 electromagnets, evenly distributed across its sides. By powering them on or off, a unibot can latch onto other robots.
 
-Electronic control components, such as the esp32 and motor drivers are mainly contained in the left valence limb, while the battery is in the central limb. The right valence limb is left entirely empty:
+Electronic components are distributed equally between the three hollow limbs, though plenty of additional space is left available for upgrades such as additional sensors, larger motors, or an increased battery capacity.
 
-<img width="742" height="116" alt="image" src="https://github.com/user-attachments/assets/cfa13068-fbd4-4dc6-acd8-3685405428e1" />
+# Reconfiguration of the unibots:
 
-This space is left available for upgrades such as additional sensors, larger motors, or an increased battery capacity.
+The primary goal of this project was to create a robot that could be reconfigured to suit any task and environment. Currently, unibots must be reconfigured by hand, since they have no ability to sense their spatial position.
 
-Currently, unibots must be reconfigured by hand.
+Circular rings are affixed at every magnet joint. This prevents shear forces from acting upon the magnets and detaching them from each other.
 
 # Manufacture and assembly:
 
@@ -30,4 +30,4 @@ To enable fast and cost-effective deployment of these robots at scale, their des
 
 Parts are fastened with m3 bolts and captive nuts. This makes disassembly simple and non-destructive, so damaged parts can be swapped out in minutes.
 
-All custom parts can be manufactured on a domestic FDM 3D-printer.
+All custom parts can be manufactured on a domestic FDM 3D-printer, and are designed to be printed from PETG-CF and TPU 90A.
