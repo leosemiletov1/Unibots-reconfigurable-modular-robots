@@ -9,5 +9,4 @@ PETG print settings: 3 perimeters, 60% gyroid infill, Tree supports, 0mm support
 TPU print settings: 3 perimeters, 15% gyroid infill, Tree supports
 
 Post-processing:
-
-most of the captive nut recesses have sacrificial 0.3mm skins under each overhang. These can be pierced with a 2m drill/awl.
+- most of the captive nut recesses have sacrificial 0.3mm skins under each overhang. These can be pierced with a 2m drill/awl.
