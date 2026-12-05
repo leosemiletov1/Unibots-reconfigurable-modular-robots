@@ -24,10 +24,24 @@ The primary goal of this project was to create a robot that could be reconfigure
 
 Circular rings are affixed at every magnet joint. This prevents shear forces from acting upon the magnets and detaching them from each other.
 
+When undocking, a reversed current pulse can be sent to the magnets, repelling the bonds between magnets and disassembling the bots.
+
+Some of the possible configurations are as follows:
+
+A dog-like quadruped design
+
+A claw-like quadruped design
+
+A rolling wheel design
+
+A 4-axis delta manipulator platform
+
 # Manufacture and assembly:
 
-To enable fast and cost-effective deployment of these robots at scale, their design has been optimized for low-cost, minimal-assembly manufacture. When components are purchased in bulk, total cost per robot can be decreased to under £80.
+To enable fast and cost-effective deployment of these robots at scale, their design has been optimized for low-cost, minimal-assembly manufacture. When components are purchased in bulk, total cost per robot can be decreased to under £130.
 
 Parts are fastened with m3 bolts and captive nuts. This makes disassembly simple and non-destructive, so damaged parts can be swapped out in minutes.
 
 All custom parts can be manufactured on a domestic FDM 3D-printer, and are designed to be printed from PETG-CF and TPU 90A.
+
+An assembly guide is included in this repo
