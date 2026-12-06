@@ -1,0 +1,242 @@
+{
+  "version": 1,
+  "author": "Unibot Team",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-xiao-esp32-s3",
+      "id": "xiao",
+      "top": -210,
+      "left": 960,
+      "attrs": { "flashSize": "8", "serialInterface": "usb" }
+    },
+    {
+      "type": "chip-pca9685",
+      "id": "pca",
+      "top": -40,
+      "left": 700,
+      "attrs": { "role": "servos_only_0x40" }
+    },
+    {
+      "type": "chip-diode-ss14",
+      "id": "diode_usb",
+      "top": -260,
+      "left": 760,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_vdiv_top",
+      "top": -340,
+      "left": 860,
+      "attrs": { "value": "100000" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_vdiv_bot",
+      "top": -300,
+      "left": 960,
+      "rotate": 90,
+      "attrs": { "value": "47000" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_oe",
+      "top": -100,
+      "left": 860,
+      "rotate": 90,
+      "attrs": { "value": "10000", "label": "OE# Servos Only" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_sda",
+      "top": -150,
+      "left": 820,
+      "rotate": 90,
+      "attrs": { "value": "4700" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_scl",
+      "top": -150,
+      "left": 850,
+      "rotate": 90,
+      "attrs": { "value": "4700" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_stat",
+      "top": -155,
+      "left": 1070,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_stat",
+      "top": -185,
+      "left": 1150,
+      "attrs": { "color": "cyan", "label": "STATUS" }
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "servo_r",
+      "top": -40,
+      "left": 1120,
+      "attrs": { "label": "NB-H015 Right (CH0)" }
+    },
+    {
+      "type": "chip-hbridge-drv8833",
+      "id": "hbridge_p3",
+      "top": 180,
+      "left": 860,
+      "attrs": { "i2cAddr": "65", "inaAddr": "0x44", "shuntOhms": "50" }
+    },
+    {
+      "type": "chip-magnet-bank",
+      "id": "mag_p3",
+      "top": 180,
+      "left": 1070,
+      "attrs": { "mode": "bidirectional" }
+    },
+    {
+      "type": "chip-buck-5v",
+      "id": "bec_5v",
+      "top": -260,
+      "left": 160,
+      "attrs": {}
+    },
+    {
+      "type": "chip-bno085",
+      "id": "imu",
+      "top": -110,
+      "left": 320,
+      "attrs": {}
+    },
+    {
+      "type": "chip-hbridge-drv8833",
+      "id": "hbridge_p1",
+      "top": 180,
+      "left": 160,
+      "attrs": { "i2cAddr": "66", "inaAddr": "0x45", "shuntOhms": "50" }
+    },
+    {
+      "type": "chip-magnet-bank",
+      "id": "mag_p1",
+      "top": 180,
+      "left": 370,
+      "attrs": { "mode": "bidirectional" }
+    },
+    {
+      "type": "chip-lipo-2s",
+      "id": "lipo",
+      "top": -280,
+      "left": -520,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-slide-switch",
+      "id": "sw_main",
+      "top": -280,
+      "left": -340,
+      "attrs": { "value": "1" }
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "servo_l",
+      "top": -40,
+      "left": -520,
+      "attrs": { "label": "NB-H015 Left (CH1)" }
+    },
+    {
+      "type": "chip-hbridge-drv8833",
+      "id": "hbridge_p2",
+      "top": 180,
+      "left": -460,
+      "attrs": { "i2cAddr": "67", "inaAddr": "0x46", "shuntOhms": "50" }
+    },
+    {
+      "type": "chip-magnet-bank",
+      "id": "mag_p2",
+      "top": 180,
+      "left": -250,
+      "attrs": { "mode": "bidirectional" }
+    }
+  ],
+  "connections": [
+    [ "lipo:V+", "sw_main:1", "red", [ "h20" ] ],
+    [ "sw_main:2", "bec_5v:VIN", "red", [ "v-60", "h480" ] ],
+    [ "sw_main:2", "pca:V+", "red", [ "v-60", "h1020", "v280" ] ],
+    [ "sw_main:2", "servo_r:V+", "red", [ "v-60", "h1400" ] ],
+    [ "sw_main:2", "servo_l:V+", "red", [ "v80", "h-180" ] ],
+    [ "sw_main:2", "hbridge_p2:VBAT", "red", [ "v40", "h-120", "v420" ] ],
+    [ "sw_main:2", "hbridge_p1:VBAT", "red", [ "v-60", "h480", "v480" ] ],
+    [ "sw_main:2", "hbridge_p3:VBAT", "red", [ "v-60", "h1180", "v480" ] ],
+    [ "sw_main:2", "r_vdiv_top:1", "red", [ "v-60", "h1180" ] ],
+
+    [ "lipo:GND", "servo_l:GND", "black", [ "h-10", "v250" ] ],
+    [ "lipo:GND", "hbridge_p2:GND", "black", [ "h-10", "v460" ] ],
+    [ "lipo:GND", "bec_5v:GND", "black", [ "h20", "v60", "h660" ] ],
+    [ "lipo:GND", "imu:GND", "black", [ "h20", "v170", "h820" ] ],
+    [ "lipo:GND", "hbridge_p1:GND", "black", [ "h20", "v460", "h660" ] ],
+    [ "lipo:GND", "pca:GND", "black", [ "h20", "v240", "h1200" ] ],
+    [ "lipo:GND", "xiao:GND", "black", [ "h20", "v80", "h1460" ] ],
+    [ "xiao:GND", "r_vdiv_bot:2", "black", [ "h10", "v-90" ] ],
+    [ "xiao:GND", "led_stat:C", "black", [ "h160" ] ],
+    [ "xiao:GND", "servo_r:GND", "black", [ "h10", "v180" ] ],
+    [ "xiao:GND", "hbridge_p3:GND", "black", [ "h10", "v390", "h-180" ] ],
+
+    [ "bec_5v:5V_OUT", "diode_usb:A", "orange", [ "h40", "v-20", "h500" ] ],
+    [ "diode_usb:K", "xiao:5V", "orange", [ "h120", "v60" ] ],
+
+    [ "xiao:3V3", "pca:VCC", "gold", [ "h-20", "v130", "h-160" ] ],
+    [ "xiao:3V3", "imu:3V3", "gold", [ "h-20", "v70", "h-680" ] ],
+    [ "xiao:3V3", "hbridge_p3:3V3", "gold", [ "h-20", "v360", "h-120" ] ],
+    [ "xiao:3V3", "hbridge_p1:3V3", "gold", [ "h-20", "v360", "h-820" ] ],
+    [ "xiao:3V3", "hbridge_p2:3V3", "gold", [ "h-20", "v360", "h-1440" ] ],
+    [ "xiao:3V3", "r_oe:1", "gold", [ "h-20", "v40", "h-110" ] ],
+    [ "xiao:3V3", "r_sda:1", "gold", [ "h-20", "v10", "h-150" ] ],
+    [ "xiao:3V3", "r_scl:1", "gold", [ "h-20", "v10", "h-120" ] ],
+
+    [ "r_vdiv_top:2", "r_vdiv_bot:1", "magenta", [ "h20" ] ],
+    [ "r_vdiv_bot:1", "xiao:D2", "magenta", [ "v40", "h-30", "v80" ] ],
+
+    [ "xiao:D4", "pca:SDA", "green", [ "h-120", "v110" ] ],
+    [ "xiao:D4", "imu:SDA", "green", [ "h-120", "v50", "h-480" ] ],
+    [ "xiao:D4", "hbridge_p3:SDA", "green", [ "h-120", "v340" ] ],
+    [ "xiao:D4", "hbridge_p1:SDA", "green", [ "h-120", "v340", "h-700" ] ],
+    [ "xiao:D4", "hbridge_p2:SDA", "green", [ "h-120", "v340", "h-1320" ] ],
+    [ "r_sda:2", "pca:SDA", "green", [ "v20" ] ],
+
+    [ "xiao:D5", "pca:SCL", "yellow", [ "h-100", "v110" ] ],
+    [ "xiao:D5", "imu:SCL", "yellow", [ "h-100", "v50", "h-500" ] ],
+    [ "xiao:D5", "hbridge_p3:SCL", "yellow", [ "h-100", "v350" ] ],
+    [ "xiao:D5", "hbridge_p1:SCL", "yellow", [ "h-100", "v350", "h-720" ] ],
+    [ "xiao:D5", "hbridge_p2:SCL", "yellow", [ "h-100", "v350", "h-1340" ] ],
+    [ "r_scl:2", "pca:SCL", "yellow", [ "v20" ] ],
+
+    [ "xiao:D1", "imu:INT", "cyan", [ "h-80", "v100", "h-520" ] ],
+    [ "xiao:D0", "pca:OE", "gray", [ "h-60", "v180" ] ],
+    [ "r_oe:2", "pca:OE", "gray", [ "v40" ] ],
+    [ "xiao:D3", "r_stat:1", "cyan", [ "h-20", "v30", "h110" ] ],
+    [ "r_stat:2", "led_stat:A", "cyan", [ "h10" ] ],
+
+    [ "pca:CH0", "servo_r:PWM", "purple", [ "h260", "v-50" ] ],
+    [ "pca:CH1", "servo_l:PWM", "purple", [ "h-1240", "v-40" ] ],
+
+    [ "hbridge_p3:PY_A", "mag_p3:PY-", "red", [ "h20" ] ],
+    [ "hbridge_p3:NY_A", "mag_p3:NY-", "green", [ "h20" ] ],
+    [ "hbridge_p3:PZ_A", "mag_p3:PZ-", "blue", [ "h20" ] ],
+    [ "hbridge_p3:NZ_A", "mag_p3:NZ-", "yellow", [ "h20" ] ],
+
+    [ "hbridge_p1:PY_A", "mag_p1:PY-", "red", [ "h20" ] ],
+    [ "hbridge_p1:NY_A", "mag_p1:NY-", "green", [ "h20" ] ],
+    [ "hbridge_p1:PZ_A", "mag_p1:PZ-", "blue", [ "h20" ] ],
+    [ "hbridge_p1:NZ_A", "mag_p1:NZ-", "yellow", [ "h20" ] ],
+
+    [ "hbridge_p2:PY_A", "mag_p2:PY-", "red", [ "h20" ] ],
+    [ "hbridge_p2:NY_A", "mag_p2:NY-", "green", [ "h20" ] ],
+    [ "hbridge_p2:PZ_A", "mag_p2:PZ-", "blue", [ "h20" ] ],
+    [ "hbridge_p2:NZ_A", "mag_p2:NZ-", "yellow", [ "h20" ] ]
+  ],
+  "dependencies": {}
+}

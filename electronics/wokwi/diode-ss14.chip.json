@@ -1,0 +1,5 @@
+{
+  "name": "SS14 Schottky Diode",
+  "author": "Unibot Team",
+  "pins": ["A", "K"]
+}

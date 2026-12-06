@@ -1,0 +1,5 @@
+{
+  "name": "Pololu 5V 3A UBEC",
+  "author": "Unibot Team",
+  "pins": ["VIN", "GND", "GND_OUT", "5V_OUT"]
+}

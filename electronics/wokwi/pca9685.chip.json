@@ -1,0 +1,8 @@
+{
+  "name": "PCA9685 16-Ch I2C PWM (0x40)",
+  "author": "Unibot Team",
+  "pins": [
+    "", "CH1", "", "CH6", "CH7", "CH8", "CH9", "", "CH10", "CH11", "CH12", "CH13",
+    "CH5", "CH4", "CH3", "CH2", "CH0", "", "V+", "OE", "SCL", "SDA", "GND", "VCC"
+  ]
+}

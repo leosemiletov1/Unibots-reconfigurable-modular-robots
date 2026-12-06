@@ -1,0 +1,5 @@
+{
+  "name": "8x KK-P25 Magnet Bank (4 Faces)",
+  "author": "Unibot Team",
+  "pins": ["M+", "PY-", "NY-", "PZ-", "NZ-", "LED_NZ", "LED_PZ", "LED_NY", "LED_PY", ""]
+}

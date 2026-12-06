@@ -1,0 +1,38 @@
+{
+  "name": "Local I2C + Dual DRV8833 H-Bridge + 0.05R Shunt",
+  "author": "Unibot Team",
+  "pins": [
+    "VBAT",
+    "GND",
+    "3V3",
+    "SDA",
+    "SCL",
+    "nSLEEP",
+    "PY_A",
+    "PY_B",
+    "NY_A",
+    "NY_B",
+    "PZ_A",
+    "PZ_B",
+    "NZ_A",
+    "NZ_B"
+  ],
+  "controls": [
+    {
+      "id": "i2cAddr",
+      "label": "I2C PWM Addr (0x41/42/43)",
+      "type": "range",
+      "min": 65,
+      "max": 67,
+      "step": 1
+    },
+    {
+      "id": "shuntOhms",
+      "label": "Low-Side Shunt (mOhm)",
+      "type": "range",
+      "min": 50,
+      "max": 50,
+      "step": 1
+    }
+  ]
+}
