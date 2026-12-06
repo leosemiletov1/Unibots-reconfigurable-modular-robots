@@ -139,3 +139,8 @@
 
 # 11; flashing and calibration
 
+- flash firmware while the battery is disconnected;
+- Open firmware/unibot_esp32s3/ in VS Code + PlatformIO.
+- Plug a USB-C cable into Part 3's distal tip and click PlatformIO: Upload
+
+- run "scan" over the serial monitor, and verify that all 8 i2c devices respond
