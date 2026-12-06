@@ -57,3 +57,9 @@ D5 -> I2C SCL
 0x46 -> INA219 shunt monitor (Part 2)
 
 0x4A -> IMU
+
+# wokwi diagram:
+
+As part of this project i've created an editable wiring diagram in wokwi. To view it, open wokwi.com and create a new xiao esp32-s3 project
+
+Then, replace the contents of the diagram.json with the one in the wokwi folder of this repo, and import into wokwi libraries.txt and all the custom chip files from this project
