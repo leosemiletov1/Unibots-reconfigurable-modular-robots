@@ -1,0 +1,32 @@
+[wokwi]
+version = 1
+firmware = ".pio/build/seeed_xiao_esp32s3/firmware.bin"
+elf = ".pio/build/seeed_xiao_esp32s3/firmware.elf"
+
+[[chip]]
+name = "lipo-2s"
+binary = "lipo-2s.chip.wasm"
+
+[[chip]]
+name = "buck-5v"
+binary = "buck-5v.chip.wasm"
+
+[[chip]]
+name = "diode-ss14"
+binary = "diode-ss14.chip.wasm"
+
+[[chip]]
+name = "bno085"
+binary = "bno085.chip.wasm"
+
+[[chip]]
+name = "pca9685"
+binary = "pca9685.chip.wasm"
+
+[[chip]]
+name = "mosfet-4ch"
+binary = "mosfet-4ch.chip.wasm"
+
+[[chip]]
+name = "magnet-bank"
+binary = "magnet-bank.chip.wasm"
