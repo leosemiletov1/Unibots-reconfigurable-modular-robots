@@ -1,0 +1,16 @@
+{
+  "dog": {
+    "spine": 1,
+    "front_l": 2,
+    "front_r": 3,
+    "rear_l": 4,
+    "rear_r": 5
+  },
+  "claw": {
+    "hub": 1,
+    "leg_front": 2,
+    "leg_back": 3,
+    "leg_right": 4,
+    "leg_left": 5
+  }
+}
