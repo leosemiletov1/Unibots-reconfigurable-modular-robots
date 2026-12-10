@@ -1,25 +1,25 @@
-category,item,spec_notes,qty,unit_price_gbp,total_gbp,unit_price_usd,total_usd,source,link
-Actuation,DSSERVO BLS4355 Servo,"Low-profile brushless digital servo, 25T spline (40.8 x 20.2 x 29.5 mm)",2,25.69,51.38,32.63,65.25,AliExpress,https://www.aliexpress.com/item/1005013438722956.html
-Mechanical,MR148ZZ Thin-Section Ball Bearing,8 x 14 x 4 mm shielded ball bearing,6,0.95,5.70,1.21,7.24,RC Bearings UK,https://www.rcbearings.co.uk/index.php?route=product/product&product_id=195
-Mechanical,Ø3.2 mm Stainless Steel Rod,3.2 mm diameter x 100 mm stainless steel rod,1,2.50,2.50,3.17,3.17,eBay UK,https://www.ebay.co.uk/itm/307224324270
-Electromagnets,"Holding Electromagnet (P25 Series, 6V DC)","Ø25 mm, 6V DC holding electromagnet, rear M3 tap, side lead",24,1.63,39.12,2.07,49.68,AliExpress,https://www.aliexpress.com/item/1005004388297719.html
-Power,2S 7.4V 1100 mAh 60C LiPo Battery,GNB 1100mAh 2S pack with XT30 + JST-XH 3-pin balance plug,1,8.35,8.35,10.60,10.60,HobbyRC UK,https://www.hobbyrc.co.uk/gnb-1100mah-2s-60c-lihv-battery-xt30
-Power,5V / 3A Step-Down UBEC,5V 3A switching buck regulator (already owned),1,0.00,0.00,0.00,0.00,Already owned,
-Power,KCD11 Mini Rocker Power Switch (SW1),15 x 10 mm mini rocker switch (rated 3A-6A; switch at idle),1,0.50,0.50,0.64,0.64,eBay,https://www.ebay.co.uk/itm/388108733874
-Power,XT30U Male/Female Connector Pair,XT30U power connector pair (pro-rata from 10-pack),1,0.40,0.40,0.51,0.51,Unmanned Tech UK,https://www.unmannedtechshop.co.uk/products/xt30u-connectors-pack-of-10
-Electronics,Seeed Studio XIAO ESP32-S3,ESP32-S3 MCU board (.39 on official Seeed store),1,5.82,5.82,7.39,7.39,Seeed Studio,https://www.seeedstudio.com/XIAO-ESP32S3-p-5627.html
-Electronics,Generic GY-BNO085 9-DoF IMU Module,"BNO085 9-DoF IMU breakout, I2C 0x4A",1,12.00,12.00,15.24,15.24,eBay UK,https://www.ebay.co.uk/itm/206657354615
-Electronics,Generic PCA9685 16-Ch 12-Bit I2C PWM Driver,16-channel 12-bit I2C PWM driver (0x40),1,4.00,4.00,5.08,5.08,eBay UK,https://www.ebay.co.uk/itm/204825207280
-Electronics,Generic PCF8574 I2C 8-Bit GPIO Expander Module,8-bit I2C GPIO expander (0x20/0x21/0x22),3,2.25,6.75,2.86,8.57,eBay UK,https://www.ebay.co.uk/itm/133536746402
-Electronics,Generic DRV8833 Dual H-Bridge Driver Module,"Dual H-bridge driver, 2.7-10.8V, 1.5A/ch (18 x 21 mm)",6,1.80,10.80,2.29,13.72,eBay UK,https://www.ebay.co.uk/itm/164243906489
-Electronics,Passives & Protection Kit,1N5819 / SS14 1A 40V Schottky diode + resistors (100k/47k/4.7k/10k/220R) + Ø3 mm cyan LED,1,0.80,0.80,1.02,1.02,Switch Electronics UK,https://www.switchelectronics.co.uk/products/1n5819-schottky-diode-1a-40v
-Fasteners,M3 x 5 mm Screw,"M3, 5 mm length, ISO 7380 dome/button head (already owned)",2,0.00,0.00,0.00,0.00,Already owned,
-Fasteners,M3 x 6 mm Screw,"M3, 6 mm length, ISO 7380 dome/button head (already owned)",26,0.00,0.00,0.00,0.00,Already owned,
-Fasteners,M3 x 8 mm Screw,"M3, 8 mm length, DIN 7985H pan head (already owned)",18,0.00,0.00,0.00,0.00,Already owned,
-Fasteners,M3 x 12 mm Screw,"M3, 12 mm length, DIN 7985H pan head (already owned)",2,0.00,0.00,0.00,0.00,Already owned,
-Fasteners,M3 x 16 mm Screw,"M3, 16 mm length, DIN 7985H pan head (already owned)",4,0.00,0.00,0.00,0.00,Already owned,
-Fasteners,M2 x 6 mm Screw,"M2, 6 mm length, DIN 7985H pan head (already owned)",12,0.00,0.00,0.00,0.00,Already owned,
-Fasteners,M2 x 8 mm Screw,"M2, 8 mm length, DIN 7985H pan head (already owned)",8,0.00,0.00,0.00,0.00,Already owned,
-Fasteners,M3 Thin Square Nut,"M3, 5.5 x 1.8 mm, DIN 562 thin square nut (already owned)",24,0.00,0.00,0.00,0.00,Already owned,
-Fasteners,M2 Hex Nut,"M2, 4.0 mm AF x 1.6 mm, DIN 934 hex nut (already owned)",4,0.00,0.00,0.00,0.00,Already owned,
-TOTAL,1 Complete Unibot (Remaining Parts to Buy),"Excludes already-owned UBEC & fasteners, filament, wire & solder (FX: 1 GBP = 1.27 USD)",,,148.12,,188.11,,
+category,item,notes,qty,unit_gbp,total_gbp,unit_usd,total_usd,source,link
+Actuation,DSSERVO BLS4355 Servo,low profile 25T,2,25.69,51.38,32.63,65.25,AliExpress,https://www.aliexpress.com/item/1005013438722956.html
+Mechanical,MR148ZZ Bearing,8x14x4mm,6,0.95,5.70,1.21,7.24,RC Bearings UK,https://www.rcbearings.co.uk/index.php?route=product/product&product_id=195
+Mechanical,3.2mm Steel Rod,100mm stainless,1,2.50,2.50,3.17,3.17,eBay UK,https://www.ebay.co.uk/itm/307224324270
+Electromagnets,6V Electromagnet,25mm holding magnet,24,1.63,39.12,2.07,49.68,AliExpress,https://www.aliexpress.com/item/1005004388297719.html
+Power,2S 1100mAh LiPo,7.4V XT30,1,8.35,8.35,10.60,10.60,HobbyRC UK,https://www.hobbyrc.co.uk/gnb-1100mah-2s-60c-lihv-battery-xt30
+Power,5V 3A UBEC,already owned,1,0.00,0.00,0.00,0.00,Owned,
+Power,KCD11 Rocker Switch,mini power switch,1,0.50,0.50,0.64,0.64,eBay,https://www.ebay.co.uk/itm/388108733874
+Power,XT30U Connectors,male/female pair,1,0.40,0.40,0.51,0.51,Unmanned Tech UK,https://www.unmannedtechshop.co.uk/products/xt30u-connectors-pack-of-10
+Electronics,XIAO ESP32-S3,main mcu,1,5.82,5.82,7.39,7.39,Seeed Studio,https://www.seeedstudio.com/XIAO-ESP32S3-p-5627.html
+Electronics,GY-BNO085 IMU,9-dof imu,1,12.00,12.00,15.24,15.24,eBay UK,https://www.ebay.co.uk/itm/206657354615
+Electronics,PCA9685 PWM Driver,16ch i2c,1,4.00,4.00,5.08,5.08,eBay UK,https://www.ebay.co.uk/itm/204825207280
+Electronics,PCF8574 IO Expander,i2c expander,3,2.25,6.75,2.86,8.57,eBay UK,https://www.ebay.co.uk/itm/133536746402
+Electronics,DRV8833 Motor Driver,dual h-bridge,6,1.80,10.80,2.29,13.72,eBay UK,https://www.ebay.co.uk/itm/164243906489
+Electronics,Passives,"diode, resistors, led",1,0.80,0.80,1.02,1.02,Switch Electronics UK,https://www.switchelectronics.co.uk/products/1n5819-schottky-diode-1a-40v
+Fasteners,M3 x 5mm Screw,"dome head, owned",2,0.00,0.00,0.00,0.00,Owned,
+Fasteners,M3 x 6mm Screw,"dome head, owned",26,0.00,0.00,0.00,0.00,Owned,
+Fasteners,M3 x 8mm Screw,"pan head, owned",18,0.00,0.00,0.00,0.00,Owned,
+Fasteners,M3 x 12mm Screw,"pan head, owned",2,0.00,0.00,0.00,0.00,Owned,
+Fasteners,M3 x 16mm Screw,"pan head, owned",4,0.00,0.00,0.00,0.00,Owned,
+Fasteners,M2 x 6mm Screw,"pan head, owned",12,0.00,0.00,0.00,0.00,Owned,
+Fasteners,M2 x 8mm Screw,"pan head, owned",8,0.00,0.00,0.00,0.00,Owned,
+Fasteners,M3 Square Nut,"thin, owned",24,0.00,0.00,0.00,0.00,Owned,
+Fasteners,M2 Hex Nut,owned,4,0.00,0.00,0.00,0.00,Owned,
+TOTAL,1 Unibot,1 GBP = 1.27 USD,,,148.12,,188.11,,
