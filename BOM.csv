@@ -1,28 +1,25 @@
-category,item,spec_notes,qty,unit_price_gbp,total_gbp,unit_price_usd,total_usd,source
-Actuation,DSSERVO BLS4355 Servo,"Low-profile brushless digital servo, 25T spline (replaces NEEBRC NB-H015)",2,25.00,50.00,31.75,63.50,AliExpress / RC supplier
-Actuation,25T CNC Aluminium Clamping Servo Horn,"35 mm OAL, Ø15 mm clamping hub, M3 holes at 20 & 24 mm, 7 mm bar",2,1.50,3.00,1.91,3.81,AliExpress
-Mechanical,MR148ZZ Thin-Section Ball Bearing,8 x 14 x 4 mm (3 per joint: sun pivot + upper/lower planet seats),6,0.25,1.50,0.32,1.91,AliExpress
-Mechanical,Ø3.2 mm Stainless Steel Rod,100 mm rod cut into 4 cores: 2 x 9.30 mm (sun) + 2 x 9.75 mm (planet),1,0.50,0.50,0.64,0.64,AliExpress
-Electromagnets,KK-P25/11 (ZYE1-P25/11) Electromagnet,"Ø25 x 11 mm, 6V DC, 50 N holding, rear M3 tap, side lead (12 x ±Y + 4 x distal ±Z)",16,1.35,21.60,1.71,27.43,AliExpress
-Electromagnets,KK-P25/8 (ZYE1-P25/8) Electromagnet,"Ø25 x 8 mm, 6V DC, 35 N low-profile, rear M3 tap, side lead (4 x servo ±Z + 4 x Part 1 ±Z)",8,1.30,10.40,1.65,13.21,AliExpress
-Power,2S 7.4V 1100-1200 mAh 45C LiPo Battery,Slim stick pack (<= 70 x 18 x 16.5 mm) with XT30 + JST-XH 3-pin balance plug (Part 2),1,7.50,7.50,9.53,9.53,AliExpress / RC supplier
-Power,Pololu D36V28F5 5V / 3.2A Step-Down UBEC,5V regulated rail in Part 1 (generic 5V/3A mini buck ~£2.20 also fits),1,7.00,7.00,8.89,8.89,Pololu / Mouser / Pimoroni
-Power,KCD11 Mini Rocker Power Switch (SW1),">= 15A rated, 15 x 8.5 mm bezel, snaps into Part 2 +Z roof",1,0.50,0.50,0.64,0.64,AliExpress
-Power,XT30U Male/Female Connector Pair,Main battery disconnect in Part 2 distal tip,1,0.40,0.40,0.51,0.51,AliExpress
-Power,1000 uF 16V Electrolytic Bulk Capacitor,Radial bulk decoupling cap in Part 1 (+X pocket),1,0.20,0.20,0.25,0.25,AliExpress / LCSC
-Electronics,Seeed Studio XIAO ESP32-S3,Main MCU in Part 3 roof mount (USB-C accessible at distal tip),1,4.80,4.80,6.10,6.10,Seeed / AliExpress
-Electronics,GY-BNO085 9-DoF IMU Breakout,"I2C 0x4A, mounted at Part 1 kinematic center",1,10.50,10.50,13.34,13.34,AliExpress
-Electronics,PCA9685 16-Ch 12-Bit I2C PWM Driver,"I2C 0x40, servos only (CH0/CH1) in Part 3 (+52 deg tilt)",1,1.50,1.50,1.91,1.91,AliExpress
-Electronics,Per-Segment DRV8833 H-Bridge + INA219 Board,"Local I2C + 2x DRV8833 + 0.05 ohm shunt + INA219 (0x41-43 / 0x44-46), 1 per limb",3,4.50,13.50,5.71,17.14,Custom PCB / JLCPCB
-Electronics,Passives & Protection Kit,"SS14 Schottky diode, 100k/47k divider, 2x 4.7k I2C & 10k OE# pull-ups, 220R + Ø3 mm cyan LED",1,0.60,0.60,0.76,0.76,AliExpress / LCSC
-Fasteners,M3 x 5 mm Dome/Button Head Screw (ISO 7380),carrier_top into 25T horn 24 mm tapped hole (1 per joint),2,0.03,0.06,0.04,0.08,AliExpress
-Fasteners,M3 x 6 mm Dome/Button Head Screw (ISO 7380),2x carrier_top center servo shaft + 24x electromagnet retention,26,0.03,0.78,0.04,0.99,AliExpress
-Fasteners,M3 x 8 mm Pan/Socket Head Screw,"Bottom cover plates (6x Part 3, 6x Part 1, 6x Part 2)",18,0.03,0.54,0.04,0.69,AliExpress
-Fasteners,M3 x 12 mm Pan/Socket Head Screw,carrier_bottom lower planet bearing clamp into planet_cap (1 per joint),2,0.04,0.08,0.05,0.10,AliExpress
-Fasteners,M3 x 16 mm Pan/Socket Head Screw,Semicircular servo-cradle flange mounts (2 per outer limb),4,0.04,0.16,0.05,0.20,AliExpress
-Fasteners,M2 x 6 mm Pan/Button Head Screw,2x IMU bracket + 2x xiao_rear_clamp + 8x TPU end bumpers,12,0.02,0.24,0.03,0.30,AliExpress
-Fasteners,M2 x 8 mm Round/Pan Head Screw,Servo mounting ears into cradle posts (4 per servo),8,0.02,0.16,0.03,0.20,AliExpress
-Fasteners,M3 x 1.8 mm Thin Square Nut (DIN 562),2x planet_cap + 4x cradle flange + 18x cover traps,24,0.03,0.72,0.04,0.91,AliExpress
-Fasteners,"M2 Hex Nut (DIN 934, 4.0 mm AF)",2x Part 1 IMU bosses + 2x Part 3 xiao_rear_clamp bosses,4,0.02,0.08,0.03,0.10,AliExpress
-TOTAL,1 Complete Unibot (Iteration 19),"Pro-rata per-bot hardware cost (FX: 1 GBP = 1.27 USD; excludes filament, wire & solder)",,,136.32,,173.14,
-
+category,item,spec_notes,qty,unit_price_gbp,total_gbp,unit_price_usd,total_usd,source,link
+Actuation,DSSERVO BLS4355 Servo,"Low-profile brushless digital servo, 25T spline (40.8 x 20.2 x 29.5 mm)",2,25.69,51.38,32.63,65.25,AliExpress,https://www.aliexpress.com/item/1005013438722956.html
+Mechanical,MR148ZZ Thin-Section Ball Bearing,8 x 14 x 4 mm shielded ball bearing,6,0.95,5.70,1.21,7.24,RC Bearings UK,https://www.rcbearings.co.uk/index.php?route=product/product&product_id=195
+Mechanical,Ø3.2 mm Stainless Steel Rod,3.2 mm diameter x 100 mm stainless steel rod,1,2.50,2.50,3.17,3.17,eBay UK,https://www.ebay.co.uk/itm/307224324270
+Electromagnets,"Holding Electromagnet (P25 Series, 6V DC)","Ø25 mm, 6V DC holding electromagnet, rear M3 tap, side lead",24,1.63,39.12,2.07,49.68,AliExpress,https://www.aliexpress.com/item/1005004388297719.html
+Power,2S 7.4V 1100 mAh 60C LiPo Battery,GNB 1100mAh 2S pack with XT30 + JST-XH 3-pin balance plug,1,8.35,8.35,10.60,10.60,HobbyRC UK,https://www.hobbyrc.co.uk/gnb-1100mah-2s-60c-lihv-battery-xt30
+Power,5V / 3A Step-Down UBEC,5V 3A switching buck regulator (already owned),1,0.00,0.00,0.00,0.00,Already owned,
+Power,KCD11 Mini Rocker Power Switch (SW1),15 x 10 mm mini rocker switch (rated 3A-6A; switch at idle),1,0.50,0.50,0.64,0.64,eBay,https://www.ebay.co.uk/itm/388108733874
+Power,XT30U Male/Female Connector Pair,XT30U power connector pair (pro-rata from 10-pack),1,0.40,0.40,0.51,0.51,Unmanned Tech UK,https://www.unmannedtechshop.co.uk/products/xt30u-connectors-pack-of-10
+Electronics,Seeed Studio XIAO ESP32-S3,ESP32-S3 MCU board (.39 on official Seeed store),1,5.82,5.82,7.39,7.39,Seeed Studio,https://www.seeedstudio.com/XIAO-ESP32S3-p-5627.html
+Electronics,Generic GY-BNO085 9-DoF IMU Module,"BNO085 9-DoF IMU breakout, I2C 0x4A",1,12.00,12.00,15.24,15.24,eBay UK,https://www.ebay.co.uk/itm/206657354615
+Electronics,Generic PCA9685 16-Ch 12-Bit I2C PWM Driver,16-channel 12-bit I2C PWM driver (0x40),1,4.00,4.00,5.08,5.08,eBay UK,https://www.ebay.co.uk/itm/204825207280
+Electronics,Generic PCF8574 I2C 8-Bit GPIO Expander Module,8-bit I2C GPIO expander (0x20/0x21/0x22),3,2.25,6.75,2.86,8.57,eBay UK,https://www.ebay.co.uk/itm/133536746402
+Electronics,Generic DRV8833 Dual H-Bridge Driver Module,"Dual H-bridge driver, 2.7-10.8V, 1.5A/ch (18 x 21 mm)",6,1.80,10.80,2.29,13.72,eBay UK,https://www.ebay.co.uk/itm/164243906489
+Electronics,Passives & Protection Kit,1N5819 / SS14 1A 40V Schottky diode + resistors (100k/47k/4.7k/10k/220R) + Ø3 mm cyan LED,1,0.80,0.80,1.02,1.02,Switch Electronics UK,https://www.switchelectronics.co.uk/products/1n5819-schottky-diode-1a-40v
+Fasteners,M3 x 5 mm Screw,"M3, 5 mm length, ISO 7380 dome/button head (already owned)",2,0.00,0.00,0.00,0.00,Already owned,
+Fasteners,M3 x 6 mm Screw,"M3, 6 mm length, ISO 7380 dome/button head (already owned)",26,0.00,0.00,0.00,0.00,Already owned,
+Fasteners,M3 x 8 mm Screw,"M3, 8 mm length, DIN 7985H pan head (already owned)",18,0.00,0.00,0.00,0.00,Already owned,
+Fasteners,M3 x 12 mm Screw,"M3, 12 mm length, DIN 7985H pan head (already owned)",2,0.00,0.00,0.00,0.00,Already owned,
+Fasteners,M3 x 16 mm Screw,"M3, 16 mm length, DIN 7985H pan head (already owned)",4,0.00,0.00,0.00,0.00,Already owned,
+Fasteners,M2 x 6 mm Screw,"M2, 6 mm length, DIN 7985H pan head (already owned)",12,0.00,0.00,0.00,0.00,Already owned,
+Fasteners,M2 x 8 mm Screw,"M2, 8 mm length, DIN 7985H pan head (already owned)",8,0.00,0.00,0.00,0.00,Already owned,
+Fasteners,M3 Thin Square Nut,"M3, 5.5 x 1.8 mm, DIN 562 thin square nut (already owned)",24,0.00,0.00,0.00,0.00,Already owned,
+Fasteners,M2 Hex Nut,"M2, 4.0 mm AF x 1.6 mm, DIN 934 hex nut (already owned)",4,0.00,0.00,0.00,0.00,Already owned,
+TOTAL,1 Complete Unibot (Remaining Parts to Buy),"Excludes already-owned UBEC & fasteners, filament, wire & solder (FX: 1 GBP = 1.27 USD)",,,148.12,,188.11,,
