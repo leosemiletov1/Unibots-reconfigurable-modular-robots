@@ -6,6 +6,24 @@ The robot is made up of a multitude of identical sub-units, or "unibots" which c
 
 <img width="677" height="265" alt="image" src="https://github.com/user-attachments/assets/e9edff20-e4ca-41cb-ba81-91daedcea86b" />
 
+## Design inspiration and iteration:
+
+Most existing robots are created for completing a single specialized task (like assembling a specific product), and are typically incapable of effectively completing any other task. This means that once they become obsolete or EOL, there is little to no way for them to be repurposed effectively. Eventually they often become e-waste or abandoned.
+
+With this project i wanted to create a robot capable of changing its own appearance and configuration in order to adapt to various tasks or situations. It would be composed of many identical sub-units (or "unibots") that could mate to each other with electromagnets. Some of primary inspiration for this came from the following projects:
+
+The PolyBot-G3 made by researchers from the university of Pennsylvania;
+<img width="723" height="900" alt="image" src="https://github.com/user-attachments/assets/291246ac-dfe6-4f83-bcad-3b2247a48db6" />
+
+The YaMoR robot:
+<img width="99" height="150" alt="image" src="https://github.com/user-attachments/assets/f46959c3-835a-49e2-9b3f-e437a9e15861" />
+<img width="700" height="294" alt="image" src="https://github.com/user-attachments/assets/eb203d2e-86b4-431d-a9b6-6aa611c61522" />
+
+The M-TRAN robot:
+<img width="850" height="667" alt="image" src="https://github.com/user-attachments/assets/10c89d93-4ea3-4cf6-be65-13c84736c860" />
+
+By researching these previous projects, i was also able to identify several key weaknesses of my planned design, and how i could improve upon them
+
 ## Design architecture of the unibot:
 
 Each individual bot consists of three main limbs, with two rolling contact geared joints between the limbs. Each joint is powered by a servo motor, and is capable of 330 degrees of rotation.
