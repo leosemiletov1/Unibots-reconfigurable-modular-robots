@@ -22,7 +22,9 @@ The YaMoR robot:
 The M-TRAN robot:
 <img width="850" height="667" alt="image" src="https://github.com/user-attachments/assets/10c89d93-4ea3-4cf6-be65-13c84736c860" />
 
-By researching these previous projects, i was also able to identify several key weaknesses of my planned design, and how i could improve upon them
+By researching these previous projects, i was also able to identify several key weaknesses present within my planned design, and how i could improve upon them.
+
+Firstly, many of these previous robots had significant issues with the strength of electromagnets under lateral shear forces. When electromagnets become misaligned by even a few millimeters their pulling force can drop significantly. To reduce this effect, i introduced circular rings into my design that would go around bonded magnet pairs and prevent them from slipping sideways. This would also have the added benefit of preventing dust and debris from entering the space between two bonded magnets.
 
 ## Design architecture of the unibot:
 
