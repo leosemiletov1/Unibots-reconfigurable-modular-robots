@@ -46,7 +46,7 @@ Electronic components are distributed equally between the three hollow limbs, th
 
 ## Reconfiguration of the unibots:
 
-The primary goal of this project was to create a robot that could be reconfigured to suit any task and environment. Currently, unibots must be reconfigured by hand, since they have no ability to autonomously sense each other's position.
+The primary goal of this project was to create a robot that could be reconfigured to suit any task and environment. Currently, unibots must be reconfigured by hand since they have no ability to autonomously sense each other's position.
 
 Removable circular rings are affixed at every magnet joint. This prevents shear forces from acting upon the magnets and detaching them from each other.
 
