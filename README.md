@@ -26,6 +26,8 @@ By researching these previous projects, i was also able to identify several key 
 
 Firstly, many of these previous robots had significant issues with the strength of electromagnets under lateral shear forces. When electromagnets become misaligned by even a few millimeters their pulling force can drop significantly. To reduce this effect, i introduced circular rings into my design that would go around bonded magnet pairs and prevent them from slipping sideways. This would also have the added benefit of preventing dust and debris from entering the space between two bonded magnets.
 
+A second issue that i identified was the rapid scaling of torque at a robot's base joint. When multiple unibots are attached in a row, the joint at the very base experiences high loads. Because of this, previous modular robot projects were only able to chain several robot units together until the torque became too much to handle. To account for this in my design, i had to switch from 20kg*cm brushed servo motors to 55kg *cm brushless servo motors. 
+
 ## Design architecture of the unibot:
 
 Each individual bot consists of three main limbs, with two rolling contact geared joints between the limbs. Each joint is powered by a servo motor, and is capable of 330 degrees of rotation.
