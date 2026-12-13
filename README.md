@@ -10,7 +10,7 @@ The robot is made up of a multitude of identical sub-units, or "unibots" which c
 
 Most existing robots are created for completing a single specialized task (like assembling a specific product), and are typically incapable of effectively completing any other task. This means that once they become obsolete or EOL, there is little to no way for them to be repurposed effectively. Eventually they often become e-waste or abandoned.
 
-With this project i wanted to create a robot capable of changing its own appearance and configuration in order to adapt to various tasks or situations. It would be composed of many identical sub-units (or "unibots") that could mate to each other with electromagnets. Some of primary inspiration for this came from the following projects:
+With this project i wanted to create a robot capable of changing its own appearance and configuration in order to adapt to various tasks or situations. It would be composed of many identical sub-units (or "unibots") that could mate to each other with electromagnets. Some of my primary inspiration for this came from the following projects:
 
 The PolyBot-G3 made by researchers from the university of Pennsylvania;
 <img width="723" height="900" alt="image" src="https://github.com/user-attachments/assets/291246ac-dfe6-4f83-bcad-3b2247a48db6" />
